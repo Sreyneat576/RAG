@@ -1,0 +1,51 @@
+﻿id,type,question,expected,file,pages
+A01,annual report,How much was ChokChey's loan outstanding at the end of 2025?,USD 42.2 million (42198656),ChokChey Annual Report 2025.pdf,3 4 52 63
+A02,annual report,How many active clients does ChokChey have in 2025?,"4,159",ChokChey Annual Report 2025.pdf,3 4 52
+A03,annual report,How many employees did ChokChey have at the end of 2024?,223,ChokChey Annual Report 2025.pdf,57
+A04,annual report,How many branches does ChokChey have and in how many provinces?,"10 branches including the head office, in 7 cities and provinces",ChokChey Annual Report 2025.pdf,5 32
+A05,annual report,Who are the shareholders of ChokChey?,"Hanshin Engineering and Construction Co., Ltd. and Plus International Co., Ltd.",ChokChey Annual Report 2025.pdf,2 14 15
+A06,annual report,Who is the CEO of ChokChey?,Mr. Park Cheon Gil,ChokChey Annual Report 2025.pdf,10 13 22 57
+A07,annual report,Who is the Head of IT?,Mr. Sopheap Sitha,ChokChey Annual Report 2025.pdf,24 25
+A08,annual report,What is the PAR over 30 days in 2025 and what was it in 2024?,"4.6% in 2025, 12.4% in 2024",ChokChey Annual Report 2025.pdf,4 33 53
+A09,annual report,What was the solvency ratio in 2023?,25.0%,ChokChey Annual Report 2025.pdf,53
+A10,annual report,What was ChokChey's net loss in 2025?,"USD 3,115,256 after tax (not 3,737,371, which is before tax)",ChokChey Annual Report 2025.pdf,65 66
+A11,annual report,What are the total assets at 31 December 2025?,"USD 46,350,743 (46.4 million)",ChokChey Annual Report 2025.pdf,4 52 63
+A12,annual report,How much interest income did ChokChey earn in 2025?,"USD 5,647,300",ChokChey Annual Report 2025.pdf,65
+A13,annual report,What is the smallest and biggest auto loan?,"USD 5,000 to 150,000",ChokChey Annual Report 2025.pdf,27
+A14,annual report,How many dealer partners do we have for auto loans?,30,ChokChey Annual Report 2025.pdf,27
+A15,annual report,On which days is an auto loan disbursed after the dealer referral?,Day 5 to 7,ChokChey Annual Report 2025.pdf,28
+A16,annual report,How much money was repaid by KHQR in 2025?,USD 4.76 million,ChokChey Annual Report 2025.pdf,31
+A17,annual report,What is the Win-Sol app used for?,"Mobile field management platform: digital loan workflow (onboarding, assessment, disbursement, risk monitoring, NPL alerts)",ChokChey Annual Report 2025.pdf,3 28 30 33
+A18,annual report,How many training hours must each staff member do every year?,At least 48 hours,ChokChey Annual Report 2025.pdf,40
+A19,annual report,Which company audited the 2025 financial statements?,Grant Thornton (Cambodia) Limited,ChokChey Annual Report 2025.pdf,58 62
+A20,annual report,Did ChokChey pay a dividend for 2025?,"No, none was declared or paid",ChokChey Annual Report 2025.pdf,57
+A21,annual report,When did ChokChey get its licence from the National Bank of Cambodia?,27 April 2016,ChokChey Annual Report 2025.pdf,57
+A22,annual report,Where is the head office?,"Booyoung Town I Building, Russian Federation Blvd, Sangkat Tuek Thla, Khan Saensokh, Phnom Penh",ChokChey Annual Report 2025.pdf,57 70
+A23,annual report,Which core banking system does ChokChey use?,Apsara,ChokChey Annual Report 2025.pdf,2 33
+A24,annual report,How often does Internal Audit check the branches?,Every quarter,ChokChey Annual Report 2025.pdf,33
+C01,code of conduct,What time am I not allowed to call a customer to ask for loan payment?,"On holidays, and between 9 pm and 6 am on other days, unless the consumer asks",ChokChey Code of Conduct.pdf,12
+C02,code of conduct,Can I accept a gift from a client?,"Only to strengthen business relationships, reasonable and suitable to occasion and tradition; bribery is prohibited",ChokChey Code of Conduct.pdf,7
+C03,code of conduct,How long before must we tell customers about a change in terms and conditions?,At least two weeks,ChokChey Code of Conduct.pdf,9
+C04,code of conduct,When did the Code of Conduct become effective?,4 March 2022,ChokChey Code of Conduct.pdf,15
+C05,code of conduct,Can I share customer information with another company?,"No, unless there is an agreement, the law requires it, or the consumer gives consent",ChokChey Code of Conduct.pdf,9 10
+C06,code of conduct,What can a customer do if they are not happy with how we solved their complaint?,"Go to CMA (or ABC/CAFT) for mediation, then NBC, then authorities or courts",ChokChey Code of Conduct.pdf,14
+C07,code of conduct,What must we tell a guarantor before they sign?,"They can refuse, there are financial risks, they can limit liability, they can request information (and give copies of contracts)",ChokChey Code of Conduct.pdf,11
+C08,code of conduct,In which languages must the Code of Conduct be displayed?,Khmer and English,ChokChey Code of Conduct.pdf,7
+C09,code of conduct,Can we use a customer's photo for a success story?,Only with prior written consent,ChokChey Code of Conduct.pdf,9
+C10,code of conduct,What should sales staff not do when selling a product?,"No time pressure or harassing, no pursuing after refusal, no hiding information, no threats, no deceptive marketing",ChokChey Code of Conduct.pdf,13
+J01,job description,Who does a Credit Officer report to?,Branch Manager,ChokChey JD Credit Officer.pdf,1
+J02,job description,What education does a Credit Officer need?,At least Bac II (grade 12),ChokChey JD Credit Officer.pdf,1
+J03,job description,What are the main duties of a Credit Officer?,"Screen clients, appraise loans, promote, prepare applications, ensure repayment, visit clients...",ChokChey JD Credit Officer.pdf,1
+J04,job description,Who does the Senior Sale Officer report to?,Sale Supervisor,ChokChey JD Senior Sale Officer.pdf,1
+J05,job description,How many years of experience does a Senior Sale Officer need?,Minimum 1 to 2 years,ChokChey JD Senior Sale Officer.pdf,1
+J06,job description,Which department is the Senior Sale Officer in?,Business,ChokChey JD Senior Sale Officer.pdf,1
+N01,no answer,What is the salary of a Credit Officer at ChokChey?,Not found,,
+N02,no answer,How many days of annual leave do ChokChey staff get?,Not found,,
+N03,no answer,What is the interest rate for a ChokChey auto loan?,Not found,,
+N04,no answer,What is the late payment fee at ChokChey?,Not found,,
+N05,no answer,What time does the Takhmao branch open?,Not found,,
+N06,no answer,How many new branches will ChokChey open in 2027?,Not found,,
+N07,no answer,What is the phone number of the Bati branch manager?,Not found,,
+N08,no answer,Which documents do I need to resign from my job?,Not found,,
+N09,no answer,What was ChokChey's net profit in 2021?,Not found,,
+N10,no answer,Who is the Chief Risk Officer of ChokChey?,Not found,,

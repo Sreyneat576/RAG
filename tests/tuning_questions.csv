@@ -1,0 +1,19 @@
+id,type,question,expected_answer,expected_file,expected_page
+TP1,ordinary,Which court handles disputes about loan agreements with the Citizen Potawatomi loan fund?,The Citizen Potawatomi Nation Tribal Court,commercial-loan-policy.pdf,4
+TP2,ordinary,How quickly do Citizen Potawatomi board members have to vote on a loan request from an insider?,Within three business days of receiving it,commercial-loan-policy.pdf,6
+TP3,ordinary,What does a Citizen Potawatomi borrower pay if their check is returned by the bank?,$25 fee for each returned check,commercial-loan-policy.pdf,7
+TP4,ordinary,How long does the credit union have to keep the due diligence paperwork for a loan participation it bought?,"Until the participation has been paid in full, returned to the originator, or charged off",loan-participation-policy.docx,
+TP5,ordinary,What kinds of lenders have to follow Cambodia's interest rate cap on loans?,"Microfinance deposit-taking institutions, microfinance institutions and rural credit operators under the National Bank of Cambodia's supervision",nbc-interest-rate-cap.pdf,2
+TP6,ordinary,"In Australia, what was the average interest rate on new fixed-term personal loans with a fixed rate in December 2023?",10.82% per annum,personal-lending-rates.xlsx,Data row 65
+TP7,exact,Why was the Australian lending rate series FLRPFOORF discontinued?,Data quality concerns,personal-lending-rates.xlsx,Notes row 13
+TP8,exact,Which law did Cambodia's Royal Kram NS/RKM/1199/13 promulgate?,The Law on Banking and Financial Institutions,nbc-interest-rate-cap.pdf,1
+TS1,ordinary,I still have holiday days left in December. How many can I keep for next year?,Up to 5 days,sample-leave.docx,
+TS2,ordinary,How long do we keep the paperwork about late payments once a loan is finished?,Seven years after the loan is closed,sample-policy.pdf,2
+TS3,ordinary,"Can customers phone us while the branches are closed for New Year, and at what times?",Yes. The telephone help line is open every day of the holiday from 9:00 to 15:00,sample-notice.png,1
+TS4,ordinary,"How quickly must we answer a serious complaint, the kind the branch manager deals with?",Within 10 working days,sample-complaints.docx,
+TS5,exact,What is the transfer fee for branch code BR-08?,1.30 USD,sample-fees.xlsx,Branch fees row 9
+TS6,exact,How early must a borrower hand in Form LN-207?,At least 10 business days before the early repayment,sample-policy.pdf,1
+TS7,unanswerable,What do I get paid for working overtime on a Sunday?,Not found,,
+TS8,unanswerable,What interest do we pay on a 12-month fixed deposit?,Not found,,
+TS9,unanswerable,How old must someone be to get an education loan?,Not found,,
+TS10,unanswerable,How many extra days off do I get for my own wedding?,Not found,,

@@ -1,0 +1,51 @@
+id,type,question,expected_answer,expected_file,expected_page
+P01,ordinary,What is the smallest business loan the Citizen Potawatomi loan fund will make?,$500,commercial-loan-policy.pdf,5
+P02,ordinary,"For a Citizen Potawatomi business loan, how long after closing can a borrower be allowed to go without making payments?",Up to 6 months after closing (grace period),commercial-loan-policy.pdf,7
+P03,ordinary,How much of the Citizen Potawatomi loan fund's total lending can go to new businesses that have just started?,No more than 50% of its total loans outstanding,commercial-loan-policy.pdf,8
+P04,ordinary,How many people must be present for the Citizen Potawatomi loan committee to hold a valid vote?,Three members (quorum),commercial-loan-policy.pdf,9
+P05,ordinary,"If the Citizen Potawatomi loan fund turns down an application, how soon must the applicant reapply to have the application fee they already paid count toward the new application?",Within six months of the date of the denial letter,commercial-loan-policy.pdf,10
+P06,ordinary,"At Citizen Potawatomi, how far ahead of the meeting should loan committee members receive the credit memo?",At least four days before the meeting,commercial-loan-policy.pdf,11
+P07,ordinary,When does a Citizen Potawatomi loan officer have to send the accountant the written request for the money to be paid out at closing?,At least 5 business days before the closing,commercial-loan-policy.pdf,13
+P08,ordinary,"When a Citizen Potawatomi borrower makes a payment, in what order is the money used?","First outstanding late fees, then accrued interest, then loan principal",commercial-loan-policy.pdf,15
+P09,ordinary,What do Citizen Potawatomi loan staff have to do by the time a payment is 45 days overdue?,"The Portfolio Manager or Loan Officer makes a site visit, to agree a payment plan that brings the borrower current",commercial-loan-policy.pdf,17
+P10,exact,At which bank does the Citizen Potawatomi loan fund deposit its undisbursed loan funds?,First National Bank & Trust Company of Shawnee,commercial-loan-policy.pdf,16
+P11,exact,What is the name of the loan software system the Citizen Potawatomi Portfolio Manager uses to adjust the aging of a loan?,Downhome Loan Software System,commercial-loan-policy.pdf,15
+P12,ordinary,"In the credit union's loan participation policy, what is the largest share of a loan the credit union can fund?",90% undivided interest of the total loan(s),loan-participation-policy.docx,
+P13,ordinary,"Under the credit union's loan participation policy, at what level of exposure does management have to do a credit concentration study?","When the total interest in the participation loan, combined with prior participation purchases and other debt owed to the credit union, exceeds 10% of total assets",loan-participation-policy.docx,
+P14,ordinary,"Before a credit union approves an originator for loan participations, how far back should it look at the originator's financial results?",The past 24 months,loan-participation-policy.docx,
+P15,ordinary,"After a credit union has joined a loan participation program, how often must it get and review the originator's financial information?",At least semi-annually (twice a year),loan-participation-policy.docx,
+P16,exact,Which NCUA report number is on the list of minimum information to analyze for loan participation portfolios with recourse?,"NCUA 5300 (or FPR and FPR ratios reports), if applicable",loan-participation-policy.docx,
+P17,ordinary,What is the highest yearly interest rate a microfinance institution in Cambodia may charge on a loan?,18% per annum,nbc-interest-rate-cap.pdf,2
+P18,ordinary,"In Cambodia, from what date do newly signed loan contracts have to follow the interest rate cap?",1 April 2017,nbc-interest-rate-cap.pdf,2
+P19,exact,What is the official number of the National Bank of Cambodia Prakas on the interest rate ceiling on loans?,B7-017-109 PK,nbc-interest-rate-cap.pdf,1
+P20,ordinary,"In Australia, what was the average interest rate on outstanding credit card balances being charged interest in October 2026?",19.19% per annum,personal-lending-rates.xlsx,Data row 99
+P21,ordinary,What was the average rate on outstanding margin loans in Australia in June 2022?,4.84% per annum,personal-lending-rates.xlsx,Data row 47
+P22,ordinary,How much personal credit must a bank or finance company in Australia have before its figures are included in the personal lending rates statistics?,$500 million of personal credit or more,personal-lending-rates.xlsx,Notes row 2
+S01,ordinary,A client took a loan 8 months ago and now wants to pay it all off. What charge applies?,A fee of 2 percent of the remaining balance,sample-policy.pdf,1
+S02,ordinary,A borrower has a short-term money problem. How far can the branch manager push back the payment date?,Up to 14 days,sample-policy.pdf,1
+S03,ordinary,"Our bank system was down, so a customer's instalment arrived late. Do we still charge the late fee?",No. The late fee does not apply when a bank system failure caused the delay,sample-policy.pdf,2
+S04,ordinary,I was ill at home for 4 days. Do I have to bring anything from a doctor?,"Yes, a medical note. It is needed when sick leave is longer than 2 days",sample-leave.docx,
+S05,ordinary,I want to take 12 days off in one go. Who has to say yes?,The HR director,sample-leave.docx,
+S06,ordinary,"In a normal week, what time do the branches shut on Saturdays?",12:00,sample-scan.pdf,1
+S07,ordinary,How much does Sample branch 23 charge a customer to make a transfer?,2.80 USD,sample-fees.xlsx,Branch fees row 24
+S08,ordinary,What exchange rate to the dollar is listed for Korean won?,1390,sample-fees.xlsx,Exchange row 5
+S09,ordinary,How much can someone take out of the ATM per day in the week before New Year?,800 USD per card per day,sample-notice.png,1
+S10,ordinary,"A customer's loan payment is due on 1 January, when we are shut for the holiday. When can they pay without a penalty?",On 4 January,sample-notice.png,1
+S11,ordinary,"We charged a customer 30 USD by mistake, but the same person already got money back from us four months ago. Who has to approve the refund this time?",The central complaints unit. The branch manager cannot approve it alone,sample-complaints.docx,
+S12,ordinary,A customer is unhappy with our written reply to the complaint. How long do they have to ask for another review?,30 calendar days from the written answer,sample-complaints.docx,
+S13,exact,Which form does the loan officer use to note the reason after visiting a borrower who has not paid by day 15?,Form LN-310,sample-policy.pdf,1
+S14,exact,What do we need Form CS-118 for?,"Approval of a cash withdrawal above 2,500 USD per customer per day; it is needed one working day before",sample-scan.pdf,1
+S15,exact,What is the account fee at BR-37?,10.25 USD,sample-fees.xlsx,Branch fees row 38
+S16,exact,What is the deadline for handing in CS-131?,Before 16:00 on 28 December,sample-notice.png,1
+S17,exact,What is form CC-415 used for?,To ask for a second review when the customer does not accept the answer to a complaint,sample-complaints.docx,
+S18,exact,When do I have to send in HR-020?,On the first day back after sick leave,sample-leave.docx,
+S19,unanswerable,How many weeks of maternity leave do staff get?,Not found,,
+S20,unanswerable,Who is the branch manager at BR-27?,Not found,,
+S21,unanswerable,What rate do we use to change euros into dollars?,Not found,,
+S22,unanswerable,What is the smallest amount a customer can borrow for a home repair loan?,Not found,,
+S23,unanswerable,What is the phone number or email of HR for questions about leave?,Not found,,
+S24,unanswerable,How long is the probation period for a new employee?,Not found,,
+S25,unanswerable,What yearly rate do we charge on a motorbike loan?,Not found,,
+S26,unanswerable,How much does a customer pay for an extra copy of a signed loan contract?,Not found,,
+S27,unanswerable,Which documents does a new customer need to open a savings account?,Not found,,
+S28,unanswerable,What is the yearly fee for a credit card?,Not found,,

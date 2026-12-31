@@ -1,0 +1,51 @@
+﻿id,type,question,expected,file,pages
+Q01,Company and people,Who is the CEO of ChokChey?,Mr. Park Cheon Gil,ChokChey Annual Report 2025.pdf,10 13 22 57
+Q02,Company and people,Who are the shareholders of ChokChey?,"Hanshin Engineering and Construction Co., Ltd. and Plus International Co., Ltd.",ChokChey Annual Report 2025.pdf,2 14 15
+Q03,Company and people,How many branches does ChokChey have and in how many provinces?,"10 branches including the head office, in 7 cities and provinces",ChokChey Annual Report 2025.pdf,5 32
+Q04,Company and people,Where is the head office?,"Booyoung Town I Building, Russian Federation Blvd, Sangkat Tuek Thla, Khan Saensokh, Phnom Penh",ChokChey Annual Report 2025.pdf,57 70
+Q05,Company and people,When did ChokChey get its licence from the National Bank of Cambodia?,27 April 2016,ChokChey Annual Report 2025.pdf,57
+Q06,Company and people,Who is the Head of IT?,Mr. Sopheap Sitha,ChokChey Annual Report 2025.pdf,24 25
+Q07,Company and people,Who is ChokChey's Director of HR?,Mr. LIM VUTHY,ChokChey Annual Report 2025.pdf,23
+Q08,Company and people,How many employees did ChokChey have at the end of 2024?,223,ChokChey Annual Report 2025.pdf,57
+Q09,Company and people,How many credit officers work at ChokChey?,73,ChokChey Annual Report 2025.pdf,40
+Q10,Company and people,How many training hours must each staff member do every year?,At least 48 hours,ChokChey Annual Report 2025.pdf,40
+Q11,Company and people,What is ChokChey's tax identification number?,L001-901636771,ChokChey Annual Report 2025.pdf,37
+Q12,Results and numbers,How much was ChokChey's loan outstanding at the end of 2025?,USD 42.2 million (42198656),ChokChey Annual Report 2025.pdf,3 4 52 63
+Q13,Results and numbers,How many active clients does ChokChey have in 2025?,"4,159",ChokChey Annual Report 2025.pdf,3 4 52
+Q14,Results and numbers,What is the PAR over 30 days in 2025 and what was it in 2024?,"4.6% in 2025, 12.4% in 2024",ChokChey Annual Report 2025.pdf,4 33 53
+Q15,Results and numbers,What was the solvency ratio in 2023?,25.0%,ChokChey Annual Report 2025.pdf,53
+Q16,Results and numbers,What was ChokChey's net loss after tax in 2025?,"USD 3,115,256 after tax (not 3,737,371, which is before tax)",ChokChey Annual Report 2025.pdf,65 66
+Q17,Results and numbers,What are the total assets at 31 December 2025?,"USD 46,350,743 (46.4 million)",ChokChey Annual Report 2025.pdf,4 52 63
+Q18,Results and numbers,How much interest income did ChokChey earn in 2025?,"USD 5,647,300",ChokChey Annual Report 2025.pdf,65
+Q19,Results and numbers,Did ChokChey pay a dividend for 2025?,"No, none was declared or paid",ChokChey Annual Report 2025.pdf,57
+Q20,Results and numbers,Which company audited the 2025 financial statements?,Grant Thornton (Cambodia) Limited,ChokChey Annual Report 2025.pdf,58 62
+Q21,Results and numbers,Which banks lend money to ChokChey?,"Industrial Bank of Korea, KB PRASAC Bank and Shinhan Bank",ChokChey Annual Report 2025.pdf,33
+Q22,Results and numbers,How much money was repaid by KHQR in 2025?,USD 4.76 million,ChokChey Annual Report 2025.pdf,31
+Q23,Loans and systems,What is the smallest and biggest auto loan?,"USD 5,000 to 150,000",ChokChey Annual Report 2025.pdf,27
+Q24,Loans and systems,How many dealer partners do we have for auto loans?,30,ChokChey Annual Report 2025.pdf,27
+Q25,Loans and systems,On which days is an auto loan disbursed after the dealer referral?,Day 5 to 7,ChokChey Annual Report 2025.pdf,28
+Q26,Loans and systems,What is the Win-Sol app used for?,"Mobile field management platform: digital loan workflow (onboarding, assessment, disbursement, risk monitoring, NPL alerts)",ChokChey Annual Report 2025.pdf,3 28 30 33
+Q27,Loans and systems,Which core banking system does ChokChey use?,Apsara,ChokChey Annual Report 2025.pdf,2 33
+Q28,Loans and systems,How often does Internal Audit check the branches?,Every quarter,ChokChey Annual Report 2025.pdf,33
+Q29,Rules for staff and customers,What time am I not allowed to call a customer to ask for loan payment?,"On holidays, and between 9 pm and 6 am on other days, unless the consumer asks",ChokChey Code of Conduct.pdf,12
+Q30,Rules for staff and customers,Can I accept a gift from a client?,"Only to strengthen business relationships, reasonable and suitable to occasion and tradition; bribery is prohibited",ChokChey Code of Conduct.pdf,7
+Q31,Rules for staff and customers,May an employee run a side business that conflicts with their job here?,No,ChokChey Code of Conduct.pdf,7
+Q32,Rules for staff and customers,Can I share customer information with another company?,"No, unless there is an agreement, the law requires it, or the consumer gives consent",ChokChey Code of Conduct.pdf,9 10
+Q33,Rules for staff and customers,Can we use a customer's photo for a success story?,Only with prior written consent,ChokChey Code of Conduct.pdf,9
+Q34,Rules for staff and customers,What can a customer do if they are not happy with how we solved their complaint?,"Go to CMA (or ABC/CAFT) for mediation, then NBC, then authorities or courts",ChokChey Code of Conduct.pdf,14
+Q35,Rules for staff and customers,What should sales staff not do when selling a product?,"No time pressure or harassing, no pursuing after refusal, no hiding information, no threats, no deceptive marketing",ChokChey Code of Conduct.pdf,13
+Q36,Rules for staff and customers,How long before must we tell customers about a change in terms and conditions?,At least two weeks,ChokChey Code of Conduct.pdf,9
+Q37,Rules for staff and customers,What must we tell a guarantor before they sign?,"They can refuse, there are financial risks, they can limit liability, they can request information (and give copies of contracts)",ChokChey Code of Conduct.pdf,11
+Q38,Rules for staff and customers,In which languages must the Code of Conduct be displayed?,Khmer and English,ChokChey Code of Conduct.pdf,7
+Q39,Rules for staff and customers,When did the Code of Conduct become effective?,4 March 2022,ChokChey Code of Conduct.pdf,15
+Q40,Rules for staff and customers,Up to what loan amount must we follow the Lending Guidelines?,"20,000 US dollars",ChokChey Code of Conduct.pdf,6
+Q41,Jobs,Who does a Credit Officer report to?,Branch Manager,ChokChey JD Credit Officer.pdf,1
+Q42,Jobs,What education does a Credit Officer need?,At least Bac II (grade 12),ChokChey JD Credit Officer.pdf,1
+Q43,Jobs,What are the main duties of a Credit Officer?,"Screen clients, appraise loans, promote, prepare applications, ensure repayment, visit clients...",ChokChey JD Credit Officer.pdf,1
+Q44,Jobs,Who does the Senior Sale Officer report to?,Sale Supervisor,ChokChey JD Senior Sale Officer.pdf,1
+Q45,Jobs,How many years of experience does a Senior Sale Officer need?,Minimum 1 to 2 years,ChokChey JD Senior Sale Officer.pdf,1
+Q46,Cambodian law,What is the highest yearly interest rate for a loan in Cambodia?,18% per year,nbc-interest-rate-cap.pdf,1 2
+Q47,Cambodian law,Can a foreigner own land in Cambodia?,No. Only people or legal entities of Khmer nationality can own land,LAND-LAW_010430-.pdf,
+Q48,No answer in the documents,What is the salary of a Credit Officer at ChokChey?,Not found,,
+Q49,No answer in the documents,How many days of annual leave do ChokChey staff get?,Not found,,
+Q50,No answer in the documents,What is the interest rate for a ChokChey auto loan?,Not found,,

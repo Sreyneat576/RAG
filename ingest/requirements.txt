@@ -1,0 +1,5 @@
+docling==2.159.2
+onnxruntime==1.32.0
+psycopg[binary]==3.3.11
+pgvector==0.5.1
+ollama==0.6.5

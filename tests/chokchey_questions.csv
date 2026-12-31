@@ -1,0 +1,51 @@
+﻿id,type,question,expected_answer,expected_file,expected_page
+A01,ordinary,What was ChokChey's net loss after tax in 2025?,"USD 3,115,256 (not 3,737,371, which is the loss before tax)",ChokChey Annual Report 2025.pdf,65
+A02,exact,What was ChokChey's interest income in 2025?,"USD 5,647,300",ChokChey Annual Report 2025.pdf,65
+A03,exact,How much long-term borrowing did ChokChey have at the end of 2025?,"USD 16,810,000",ChokChey Annual Report 2025.pdf,63
+A04,ordinary,Did ChokChey pay a dividend to its shareholders for 2025?,No. No dividend was declared or paid,ChokChey Annual Report 2025.pdf,57
+A05,exact,On what date did the National Bank of Cambodia give ChokChey its microfinance licence?,27 April 2016,ChokChey Annual Report 2025.pdf,57
+A06,ordinary,How many employees did ChokChey have at the end of 2024?,223,ChokChey Annual Report 2025.pdf,57
+A07,ordinary,On which stock exchange is ChokChey's holding company listed?,The Korea Exchange (Hanshin Engineering and Construction),ChokChey Annual Report 2025.pdf,57
+A08,ordinary,"On average over the whole of 2025, what share of repayments did customers make with KHQR?","32.8% (38.7% was the highest month, November; page 31 gives 38.7% without the month)",ChokChey Annual Report 2025.pdf,53
+A09,exact,How many KHQR transactions were there in 2025?,"20,852",ChokChey Annual Report 2025.pdf,31
+A10,ordinary,What is the smallest and the largest auto loan ChokChey gives?,"5,000 to 150,000 USD",ChokChey Annual Report 2025.pdf,27
+A11,ordinary,How many car dealers does ChokChey work with?,30 dealer partners,ChokChey Annual Report 2025.pdf,27
+A12,ordinary,How much paperwork does the Win-Sol app save?,70% less paperwork,ChokChey Annual Report 2025.pdf,30
+A13,ordinary,Which banks lend money to ChokChey?,"Industrial Bank of Korea, KB PRASAC Bank and Shinhan Bank",ChokChey Annual Report 2025.pdf,33
+A14,ordinary,How often does the internal audit team check the branches?,Every quarter,ChokChey Annual Report 2025.pdf,33
+A15,ordinary,How many hours of training should each staff member get in a year?,At least 48 hours,ChokChey Annual Report 2025.pdf,40
+A16,ordinary,How many credit officers work at ChokChey?,73,ChokChey Annual Report 2025.pdf,40
+A17,ordinary,How many active clients did ChokChey have in 2022?,"6,103 (only in a chart)",ChokChey Annual Report 2025.pdf,52
+A18,ordinary,Who is ChokChey's Director of HR?,Mr. LIM VUTHY,ChokChey Annual Report 2025.pdf,23
+A19,exact,What is ChokChey's tax identification number?,L001-901636771,ChokChey Annual Report 2025.pdf,37
+A20,ordinary,In which province is the new Bati branch?,Takeo,ChokChey Annual Report 2025.pdf,32
+C01,ordinary,A customer is late with a payment. At what times am I not allowed to phone them about the debt?,"On a holiday, or between 9 in the evening and 6 in the morning, unless the customer or their spouse asks for it",ChokChey Code of Conduct.pdf,13
+C02,ordinary,We want to change the terms and conditions of a loan product. How early must we tell customers?,At least two weeks before the change takes effect,ChokChey Code of Conduct.pdf,9
+C03,ordinary,A customer is not happy with how our microfinance company solved a complaint. Which association can they go to?,The Cambodia Microfinance Association (CMA),ChokChey Code of Conduct.pdf,14
+C04,exact,Which NBC Prakas covers the resolution of consumer complaints?,Prakas B7-017-299,ChokChey Code of Conduct.pdf,14
+C05,exact,From what date does the banking Code of Conduct apply?,4 March 2022,ChokChey Code of Conduct.pdf,15
+C06,exact,Up to what loan amount must we follow the Lending Guidelines?,"20,000 US dollars",ChokChey Code of Conduct.pdf,6
+C07,ordinary,Can I accept a gift from a client?,"Only to strengthen the business relationship, and it must be reasonable and fit the occasion and tradition. Any bribery is prohibited",ChokChey Code of Conduct.pdf,7
+C08,ordinary,May an employee run a side business that conflicts with their job here?,No,ChokChey Code of Conduct.pdf,7
+C09,ordinary,In which languages must the Code of Conduct be displayed?,Khmer and English,ChokChey Code of Conduct.pdf,7
+C10,ordinary,What do we need before we use a customer's photo or video as a case study?,"The customer's written consent, given before",ChokChey Code of Conduct.pdf,9
+C11,ordinary,Can a guarantor change their mind before the loan money is paid out?,"Yes, by written notice, at any time before the credit is first provided",ChokChey Code of Conduct.pdf,12
+C12,ordinary,A customer has clearly said no to a product. Can sales staff keep asking?,No. Sales staff must not continue to pursue a customer who has clearly declined,ChokChey Code of Conduct.pdf,13
+C13,exact,What is the email address of the Cambodia Microfinance Association?,info@cma-network.org,ChokChey Code of Conduct.pdf,16
+J01,ordinary,Who is the boss of a credit officer?,The Branch Manager,ChokChey JD Credit Officer.pdf,1
+J02,ordinary,What is the lowest education level needed to become a credit officer?,At least BacII (high school diploma),ChokChey JD Credit Officer.pdf,1
+J03,ordinary,Does a credit officer need to ride a motorbike?,Yes. They must ride a motorbike and be able to go to the field,ChokChey JD Credit Officer.pdf,1
+K01,ordinary,Who does the Senior Sale Officer report to?,The Sale Supervisor,ChokChey JD Senior Sale Officer.pdf,1
+K02,ordinary,How much experience does a Senior Sale Officer need?,"At least 1 to 2 years in auto loan sales, with strong communication with dealers",ChokChey JD Senior Sale Officer.pdf,1
+K03,ordinary,"After the Senior Sale Officer has collected a client's application, who gets it next?",The assessment team,ChokChey JD Senior Sale Officer.pdf,1
+K04,ordinary,Which department does the Senior Sale Officer belong to?,Business,ChokChey JD Senior Sale Officer.pdf,1
+N01,unanswerable,How many days of annual leave do ChokChey staff get?,Not found,,
+N02,unanswerable,What is the interest rate on a ChokChey auto loan?,Not found,,
+N03,unanswerable,How long is the probation period for a credit officer?,Not found,,
+N04,unanswerable,What is the phone number of the Kampong Speu branch?,Not found,,
+N05,unanswerable,Who is the manager of the Tram Kak branch?,Not found,,
+N06,unanswerable,What processing fee does a customer pay for a new loan?,Not found,,
+N07,unanswerable,How much notice must an employee give before they resign?,Not found,,
+N08,unanswerable,How many auto loans were overdue at the end of 2025?,Not found,,
+N09,unanswerable,How much did the new ChokChey Learning Center cost?,Not found,,
+N10,unanswerable,What is the monthly salary of a Senior Sale Officer?,Not found,,

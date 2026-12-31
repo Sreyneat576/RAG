@@ -1,0 +1,10 @@
+fastapi==0.168.5
+uvicorn==0.58.0
+psycopg[binary]==3.3.11
+pgvector==0.5.1
+ollama==0.6.5
+# Needed by FastAPI for file upload
+python-multipart==0.0.37
+# Shows a PDF page as a picture, with the source highlighted
+pypdfium2==5.16.1
+pillow==13.0.0

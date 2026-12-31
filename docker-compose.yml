@@ -1,0 +1,84 @@
+# All ports are open only to this PC (127.0.0.1), because the pilot has no login.
+name: rag-assistant
+
+services:
+  db:
+    image: ${PGVECTOR_IMAGE:-pgvector/pgvector:0.8.7-pg16}
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-rag}
+      POSTGRES_USER: ${POSTGRES_USER:-rag}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Copy .env.example to .env and set POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:${DB_PORT:-5434}:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      # Runs only the first time, when the database is empty.
+      - ./database:/docker-entrypoint-initdb.d:ro
+      - ./scripts:/scripts:ro
+      - ./data/backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ollama:
+    image: ollama/ollama:0.40.6
+    environment:
+      OLLAMA_NUM_PARALLEL: "1"
+      # Without this, Ollama keeps old prompts in memory (up to 8 GB) and the PC stops answering after about 30 questions.
+      LLAMA_ARG_CACHE_RAM: "0"
+    # If Ollama ever needs more, only Ollama restarts, not the whole PC.
+    mem_limit: 5500m
+    memswap_limit: 5500m
+    restart: unless-stopped
+    volumes:
+      # Models already on this PC, shared with the hrd-ai project. Read-only, so we cannot change them.
+      - ollama_models:/root/.ollama:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      DB_HOST: db
+      OLLAMA_HOST: http://ollama:11434
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8501:8000"  # the web page
+    volumes:
+      - ./data/documents:/data/documents
+      - ./web/dist:/web:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+
+  # A small helper waits here. It starts Docling only while a file is being added.
+  ingest:
+    build: ./ingest
+    env_file: .env
+    environment:
+      DB_HOST: db
+      OLLAMA_HOST: http://ollama:11434
+    volumes:
+      - ./data/documents:/data/documents:ro
+      - ./data/preview:/data/preview
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+
+volumes:
+  db_data:
+  ollama_models:
+    external: true
+    name: hrd-ai_ollama
